@@ -11,7 +11,7 @@ This folder contains the experimental task of the study: a motion-induced blindn
   </tr>
 </table>
 
-> **This is not the program that collected the data.** The 18 sessions of the study were run with the original program, kept in [`../original_task`](../original_task), under PsychoPy 2022.2.5. This program is a reorganization of that code that shows participants the same task: same stimuli, timing, design, texts and order of the screens. See [Differences from the original program](#differences-from-the-original-program).
+> **This is not the program that collected the data.** The 18 sessions of the study were run with the original program, under PsychoPy 2022.2.5. This program is a reorganization of that code that shows participants the same task: same stimuli, timing, design, texts and order of the screens. See [Differences from the original program](#differences-from-the-original-program).
 
 ## Quick start
 

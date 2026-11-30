@@ -20,7 +20,6 @@ The project is organized into the following main sections:
 - **Models**: The three preregistered models in Stan: first-order autoregressive (*continuous.stan*), two-state hidden Markov (*discrete.stan*), and two-state hidden Markov with autoregressive dynamics (*hybrid.stan*), and the measurement-error model of the correlations between methods (*me_corr.stan*).
 - **Materials**: The task, in PsychoPy.
     - *psychopy_task*: The current program of the task, with its own README. Start here to see or run the task.
-    - *original_task*: The program that collected the data (PsychoPy 2022.2.5), unchanged, with its documentation.
 - **Manuscript**: Quarto source files of the manuscript (`continuous_tracking_manuscript.qmd`) and the supplementary material (`continuous_tracking_supplementary.qmd`), and their references (`refs.bib`).
 - **_extensions**: Quarto extension used to render both documents in APA style (`apaquarto`).
 - **filters**: Lua filters that write references such as "Figure 1A" (`fig.lua`) and the title of the supplementary material (`supplement-title.lua`).
